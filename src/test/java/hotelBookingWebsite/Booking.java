@@ -236,4 +236,10 @@ public class Booking {
 		b.bookingConfirmation();
 		b.myBookingPage();
 	}
+	public void checking() {
+		System.out.println("Working");
+	}
+	public void workingCondition() {
+		System.out.println("Fine");
+	}
 }
